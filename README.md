@@ -11,7 +11,7 @@
 [![MITRE ATT&CK](https://img.shields.io/badge/Aligned_With-MITRE_ATT%26CK-C61C24?style=for-the-badge)](https://attack.mitre.org/)
 [![Privacy](https://img.shields.io/badge/Architecture-100%25_Client--Side-10B981?style=for-the-badge)](#%EF%B8%8F-architecture--privacy)
 
-**[🚀 Live Demo](https://YOUR_VERCEL_URL.vercel.app)** • **[💻 Repository](https://github.com/sayantandey21/sentinel-scope)** • **[🐛 Report Bug](https://github.com/sayantandey21/sentinel-scope/issues)**
+**[🚀 Live Demo](https://sentinel-scope-vert.vercel.app/)** • **[💻 Repository](https://github.com/sayantandey21/sentinel-scope)** • **[🐛 Report Bug](https://github.com/sayantandey21/sentinel-scope/issues)**
 
 </div>
 
