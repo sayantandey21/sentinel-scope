@@ -10,7 +10,7 @@
 [![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
 [![MITRE ATT&CK](https://img.shields.io/badge/Aligned_With-MITRE_ATT%26CK-C61C24?style=for-the-badge)](https://attack.mitre.org/)
 [![Privacy](https://img.shields.io/badge/Architecture-100%25_Client--Side-10B981?style=for-the-badge)](#%EF%B8%8F-architecture--privacy)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://github.com/sayantandey21/sentinel-scope/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 **[🚀 Live Demo](https://YOUR_VERCEL_URL.vercel.app)** • **[💻 Repository](https://github.com/sayantandey21/sentinel-scope)** • **[🐛 Report Bug](https://github.com/sayantandey21/sentinel-scope/issues)**
 
